@@ -8,5 +8,11 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'Angular19';
+  title = 'Angular Application';
+  name = 'Felipe Decker';
+
+  hello() {
+    let x = 10;
+    const y = 20;
+  }
 }
